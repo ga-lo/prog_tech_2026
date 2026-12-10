@@ -1,0 +1,11 @@
+Pillow
+tqdm
+pymediainfo
+python-docx
+openpyxl
+python-pptx
+charset-normalizer
+striprtf
+pypdf
+beautifulsoup4
+lxml
